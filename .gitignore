@@ -1,0 +1,19 @@
+# Colcon-generated workspace outputs (including nested learning workspaces)
+build/
+install/
+log/
+
+# Python-generated files and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local credentials
+.env
+.env.*
+!.env.example

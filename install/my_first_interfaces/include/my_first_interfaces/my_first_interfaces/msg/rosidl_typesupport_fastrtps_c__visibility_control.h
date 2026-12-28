@@ -1,1 +1,0 @@
-/home/relvixx/ros2_jazzy/build/my_first_interfaces/rosidl_typesupport_fastrtps_c/my_first_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h

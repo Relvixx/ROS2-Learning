@@ -24,9 +24,9 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='relvixx',
+    maintainer='Rahul Chaudhari',
     maintainer_email='Relvixx89@gmail.com',
-    description='TODO: Package description',
+    description='ROS 2 Python learning examples for topics, services, actions, parameters and launch.',
     license='TODO: License declaration',
     extras_require={
         'test': [

@@ -1,4 +1,4 @@
 {
     "wolf.disableHotModeWarning": true,
-    "cmake.sourceDirectory": "/home/relvixx/ros2_jazzy/src/my_first_interfaces"
+    "cmake.sourceDirectory": "${workspaceFolder}/src/my_first_interfaces"
 }
