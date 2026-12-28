@@ -3,8 +3,8 @@
 <package format="3">
   <name>my_first_interfaces</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="Relvixx89@gmail.com">relvixx</maintainer>
+  <description>Custom Fibonacci action interface for ROS 2 learning exercises.</description>
+  <maintainer email="Relvixx89@gmail.com">Rahul Chaudhari</maintainer>
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

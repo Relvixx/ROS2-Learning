@@ -3,12 +3,15 @@
 <package format="3">
   <name>my_first_pkg</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="Relvixx89@gmail.com">relvixx</maintainer>
+  <description>ROS 2 Python learning examples for topics, services, actions, parameters and launch.</description>
+  <maintainer email="Relvixx89@gmail.com">Rahul Chaudhari</maintainer>
   <license>TODO: License declaration</license>
 
   <depend>rclpy</depend>
   <depend>my_first_interfaces</depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>example_interfaces</exec_depend>
+  <exec_depend>rcl_interfaces</exec_depend>
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
   <test_depend>ament_copyright</test_depend>

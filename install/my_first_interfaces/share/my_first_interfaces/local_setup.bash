@@ -1,1 +1,0 @@
-/home/relvixx/ros2_jazzy/build/my_first_interfaces/ament_cmake_environment_hooks/local_setup.bash
